@@ -1,9 +1,9 @@
-# The Parrot Told My Boss
-"""The Parrot Told My Boss: write the one-line entry to /output/entry.txt."""
+# Lime Debt
+"""Lime Debt: write the one-line entry to /output/entry.txt."""
 
 import os
 
-LINE = "Your message landed while I was hand-feeding a neighbor's parrot, which repeated it to my boss before I replied."
+LINE = "Sorry I'm late—my grocery bag split at the door, and I chased one lime down the hallway like it owed me money."
 LIMIT = 160
 
 
